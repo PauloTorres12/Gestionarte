@@ -105,8 +105,7 @@ GestionArte se distribuye bajo un modelo de **licencia perpetua activada por equ
 ¿Te gustaría implementar **GestionArte** en tu comercio o solicitar una demostración personalizada?
 
 * 👤 **Desarrollador / Contacto Comercial:** Paulo Torres
-* 📧 **Email:** [contacto@gestionarte.com](mailto:tu-email-o-contacto@gmail.com) *(o consultá por privado)*
-* 💬 **WhatsApp Comercial:** *(Consultar enlace directo)*
+* 📧 **Email:** [contacto@gestionarte.com](mailto:torrespaulo33@gmail.com) *(o consultá por privado)*
 * 🌐 **GitHub:** [@PauloTorres12](https://github.com/PauloTorres12)
 
 ---
