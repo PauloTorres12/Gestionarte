@@ -7,173 +7,163 @@
 
   [![Versión](https://img.shields.io/badge/Versi%C3%B3n-2.0-2e7d32?style=for-the-badge)](https://github.com/PauloTorres12/Gestionarte)
   [![Plataforma](https://img.shields.io/badge/Plataforma-Windows%2010%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/PauloTorres12/Gestionarte)
-  [![Offline First](https://img.shields.io/badge/Modo-100%25%20Offline-success?style=for-the-badge)](https://github.com/PauloTorres12/Gestionarte)
-  [![Licencia](https://img.shields.io/badge/Licencia-Comercial-orange?style=for-the-badge)](https://github.com/PauloTorres12/Gestionarte)
+  [![Offline First](https://img.shields.io/badge/Arquitectura-100%25%20Offline-success?style=for-the-badge)](https://github.com/PauloTorres12/Gestionarte)
+  [![Licencia](https://img.shields.io/badge/Licencia-Comercial%20Perpetua-orange?style=for-the-badge)](https://github.com/PauloTorres12/Gestionarte)
 
   <br>
 
   <p align="center">
-    <strong>Una solución ágil, potente y libre de cuotas mensuales para tomar el control total de tu mostrador.</strong>
+    <strong>Software de escritorio ágil, robusto y sin costos mensuales para el control integral de ventas, inventario y caja.</strong>
   </p>
 
 </div>
 
 ---
 
-## 📸 Recorrido Visual
+## Interfaz del Sistema
 
-### ⚡ Pantalla Principal de Ventas (Punto de Venta - POS)
-> Diseñada para cobrar en segundos con teclado numérico, atajos rápidos (F3, F5) o lector de códigos de barra.
+### Pantalla Principal de Cobro (Punto de Venta)
+> Diseñada para operaciones continuas en mostrador mediante teclado, atajos directos (F3, F5) o lector de códigos de barras.
 <div align="center">
   <img src="assets/screenshots/03_pos_ventas.png" alt="Punto de Venta POS" width="95%" />
 </div>
 
 <br>
 
-### 🔍 Módulos en Detalle
+### Módulos Integrados
 
-| 🔐 Control de Acceso y Turnos | 💵 Apertura y Arqueo de Caja |
+| Control de Acceso y Turnos | Apertura y Arqueo de Caja |
 | :---: | :---: |
 | <img src="assets/screenshots/01_login.png" alt="Login" width="100%"/> | <img src="assets/screenshots/02_apertura_caja.png" alt="Apertura de Caja" width="100%"/> |
-| **Inicio de sesión seguro** por roles (Admin / Empleado). | **Arqueo ciego:** El cajero declara lo contado sin ver el saldo teórico. |
+| **Inicio de sesión seguro** con perfiles diferenciados (Administrador y Empleado). | **Arqueo ciego:** El cajero declara el efectivo contado sin acceso al saldo teórico del sistema. |
 
-| 📊 Métricas y Reportes | 👥 Cuentas Corrientes ("Fiados") |
+| Reportes Estadísticos y Rendimiento | Cuentas Corrientes de Clientes |
 | :---: | :---: |
 | <img src="assets/screenshots/04_reportes_estadisticas.png" alt="Reportes" width="100%"/> | <img src="assets/screenshots/06_cuentas_corrientes.png" alt="Cuentas Corrientes" width="100%"/> |
-| Facturación por día, semana, mes y márgenes de ganancia. | Control de saldos, deudas pendientes y entrega de dinero a cuenta. |
+| Métricas de facturación por período, márgenes de ganancia y rotación de productos. | Control de saldos pendientes, límites de crédito y comprobantes de entrega a cuenta. |
 
-| 📄 Listados e Informes Imprimibles | ⚙️ Configuración y Personalización de Ticket |
+| Listados Generales e Informes | Configuración del Sistema y Tickets |
 | :---: | :---: |
 | <img src="assets/screenshots/05_listados.png" alt="Listados" width="100%"/> | <img src="assets/screenshots/08_ajustes_sistema.png" alt="Ajustes" width="100%"/> |
-| Listados rápidos de precios, ventas del día y clientes. | Datos del negocio, recargos automáticos y pie de ticket térmico. |
+| Exportación e impresión rápida de listas de precios, compras y cierres históricos. | Personalización de datos fiscales, recargos por medio de pago y formato de comprobante. |
 
 ---
 
-## 💡 ¿Por qué elegir GestionArte?
+## Ventajas Operativas
 
-La mayoría de los sistemas actuales requieren conexión constante a internet, son lentos para cobrar o te atan a costosas suscripciones mensuales que aumentan todo el tiempo.
+La gran mayoría de los sistemas comerciales dependen de navegadores web y conexión constante a internet, generando demoras en la atención o caídas imprevistas de servicio.
 
-**GestionArte** fue diseñado desde cero para resolver la realidad del comercio de mostrador:
-* 🚀 **Velocidad instantánea:** Búsqueda en memoria RAM al milisegundo por nombre, categoría o lector de código de barras.
-* 🔌 **100% Autónomo y Offline:** Si se corta internet o hay problemas de red, tu negocio sigue facturando y cobrando sin interrupciones.
-* 💰 **Inversión Inteligente:** Sin alquileres mensuales forzados. Tu información permanece en tu equipo, segura y privada.
-* 💻 **Optimizado para Notebooks y PCs:** Diseñado para correr de forma fluida incluso en equipos modestos (resolución estándar de 1366x768 o superior).
-
----
-
-## ⚡ Módulos y Funcionalidades Principales
-
-### 🛒 1. Punto de Venta (POS) Ultrarrápido
-* **Buscador en tiempo real:** Sugerencias automáticas por nombre o código de barras.
-* **Venta por peso y unidad:** Soporte para artículos fraccionables (balanza) con precisión decimal.
-* **Múltiples medios de pago:** Efectivo, Tarjeta de Débito, Crédito, Transferencias/QR y Cuentas Corrientes.
-* **Cálculo dinámico de recargos y descuentos:** Configuración automática de porcentajes según el medio de pago seleccionado.
-* **Emisión de comprobantes:** Compatible con impresoras térmicas de tickets (58mm / 80mm) y generación de comprobantes no fiscales.
-
-### 💵 2. Control Estricto de Caja y Arqueo Ciego
-* **Apertura de turno:** Registro del fondo inicial en cada inicio de jornada.
-* **Arqueo Ciego Inteligente:** Al cerrar el turno, el cajero debe declarar el dinero en efectivo contado sin ver el saldo teórico del sistema. Esto elimina errores de conteo y evita manipulaciones.
-* **Diferencias automáticas:** El sistema compara lo ingresado contra lo registrado y emite el reporte de sobrante/faltante con hora y responsable.
-* **Control de gastos y retiros:** Salidas de dinero justificadas directamente desde el mostrador.
-* **Prevención de turnos olvidados:** Alerta automática en caso de cajas del día anterior sin cerrar.
-
-### 📦 3. Gestión de Inventario y Stock Inteligente
-* **Alertas de stock crítico:** Visualización rápida de productos por agotarse.
-* **Aumentos masivos de precios:** Actualizá listas enteras por porcentaje o por categoría en un solo clic ante variaciones de costos.
-* **Importación y Exportación masiva (Excel/CSV):** 
-  - Carga miles de productos en segundos desde planillas de proveedores.
-  - **Selector de modo inteligente:** Elegí si querés *Sumar al stock existente* (ideal para recepciones de mercadería) o *Reemplazar stock actual* (ideal tras recuentos físicos e inventarios generales).
-* **Historial de auditoría:** Cada cambio de precio o ajuste de stock queda registrado con usuario, fecha y valor previo.
-
-### 👥 4. Clientes y Cuentas Corrientes ("Fiados")
-* **Control de saldos en tiempo real:** Conocé al instante quién te debe, cuánto y el historial de pagos.
-* **Límites de crédito:** Definí un tope máximo de saldo pendiente para cada cliente.
-* **Cobranzas parciales:** Asentá entregas de dinero a cuenta con emisión de recibo correspondiente.
-
-### 🚚 5. Proveedores y Cuentas a Pagar
-* Directorio completo de distribuidores y proveedores.
-* Registro de compras, facturas recibidas y pagos efectuados.
-* Control del pasivo comercial para saber con exactitud los compromisos pendientes de pago.
-
-### 📊 6. Reportes y Métricas Comerciales
-* Resumen de facturación diario, semanal y mensual.
-* Listados de productos con mayor rotación y mejores márgenes.
-* Historial exhaustivo de todos los cierres de caja anteriores para auditoría contable.
-
-### 🔐 7. Roles y Seguridad
-* **Permisos diferenciados:** Acceso exclusivo de Administrador para ver reportes, modificar precios o configurar usuarios; interfaz simplificada y protegida para Empleados/Cajeros.
-* **Seguridad de contraseñas:** Cifrado de credenciales de alto estándar (Bcrypt).
-* **Copias de seguridad integradas:** Respaldo de la base de datos con un clic.
+GestionArte fue construido como una aplicación de escritorio nativa para garantizar rendimiento continuo:
+* **Velocidad de respuesta:** Consultas y autocompletado en memoria RAM en milisegundos, tanto por teclado como por lector de códigos.
+* **Operación 100% offline:** El comercio continúa operando sin depender de conexión a internet ni servidores externos.
+* **Sin cuotas mensuales recurrentes:** Modelo de licenciamiento perpetuo. La base de datos y la información comercial residen exclusivamente en la computadora del cliente.
+* **Compatibilidad de hardware:** Optimizado para funcionar fluidamente en computadoras estándar y notebooks (resolución 1366x768 o superior).
 
 ---
 
-## 🖥️ Requisitos del Sistema
+## Funcionalidades Principales
 
-| Componente | Requisito Recomendado |
+### 1. Punto de Venta (POS)
+* **Búsqueda instantánea:** Autocompletado dinámico por nombre, descripción o código de barras.
+* **Venta unitaria y fraccionada:** Soporte para artículos comercializados por peso (balanza) con cálculo decimal.
+* **Medios de pago múltiples:** Efectivo, tarjetas de débito/crédito, transferencias y cuentas corrientes.
+* **Recargos y descuentos automáticos:** Configuración de porcentajes según la vía de cobro empleada.
+* **Impresión de comprobantes:** Compatible con impresoras térmicas (58mm y 80mm) y generación de tickets de control interno.
+
+### 2. Gestión de Turnos y Cierres de Caja
+* **Apertura de turno:** Registro formal del fondo inicial de cada jornada.
+* **Arqueo ciego de seguridad:** Al finalizar el turno, el operador debe declarar el efectivo físico contado sin visualizar el saldo del sistema, evitando manipulaciones o ajustes arbitrarios.
+* **Cálculo de diferencias:** Identificación automática de sobrantes y faltantes con detalle de hora y usuario responsable.
+* **Registro de gastos y retiros:** Asiento directo de salidas de dinero desde el mostrador.
+* **Control de turnos pendientes:** Notificación preventiva al iniciar el día si existen cajas previas sin cerrar.
+
+### 3. Control de Stock e Inventario
+* **Alertas de stock crítico:** Señalización inmediata de productos por debajo del umbral mínimo.
+* **Ajustes de precios masivos:** Actualización de listas completas por porcentaje o categoría ante cambios de lista de proveedores.
+* **Importación y exportación (Excel / CSV):**
+  - Carga masiva de artículos en segundos reconociendo códigos, rubros y costos.
+  - **Selector de modo de stock:** Opción para *Sumar al stock existente* (recepción de mercadería) o *Reemplazar stock actual* (relevamiento e inventario físico).
+* **Registro de auditoría:** Historial detallado de modificaciones de precios y stock con identificación de fecha y usuario.
+
+### 4. Cuentas Corrientes y Proveedores
+* **Gestión de deudas de clientes:** Consulta inmediata de saldos deudores, historial de compras y pagos a cuenta.
+* **Límites de crédito:** Asignación de topes de deuda por cliente.
+* **Control de proveedores:** Directorio de distribuidores, facturas de compra y pagos programados.
+
+### 5. Reportes y Seguridad
+* **Estadísticas de facturación:** Informes por día, semana, mes y medios de cobro.
+* **Perfiles de acceso:** Nivel Administrador con permisos totales y nivel Empleado con accesos restringidos a funciones sensibles.
+* **Cifrado de credenciales:** Almacenamiento seguro de contraseñas bajo algoritmo Bcrypt.
+* **Respaldos de base de datos:** Generación y restauración de copias de seguridad en un solo paso.
+
+---
+
+## Requisitos Técnicos
+
+| Componente | Especificación Recomendada |
 | :--- | :--- |
-| **Sistema Operativo** | Windows 10 / Windows 11 (64-bit) |
-| **Procesador** | Intel Core i3 / Celeron de nueva generación / AMD Ryzen 3 o superior |
+| **Sistema Operativo** | Windows 10 / Windows 11 (64 bits) |
+| **Procesador** | Intel Core i3 / Celeron de generación reciente / AMD Ryzen 3 o superior |
 | **Memoria RAM** | 4 GB mínimo (8 GB recomendado) |
-| **Almacenamiento** | 300 MB de espacio libre en disco (SSD recomendado) |
-| **Pantalla** | Resolución de 1366x768 píxeles o superior |
-| **Periféricos** | Compatible con cualquier lector de código de barras USB y lectoras térmicas de 58mm/80mm |
+| **Almacenamiento** | 300 MB de espacio disponible en disco |
+| **Resolución de Pantalla** | 1366x768 píxeles o superior |
+| **Periféricos** | Lector de código de barras USB/inalámbrico e impresora térmica de tickets (58mm/80mm) |
 
 ---
 
-## ❓ Preguntas Frecuentes (FAQ)
+## Preguntas Frecuentes
 
 <details>
-<summary><strong>¿El sistema necesita internet para funcionar?</strong></summary>
+<summary><strong>¿El sistema requiere conexión a internet para operar?</strong></summary>
 <br>
-<strong>No.</strong> Funciona 100% de manera local y offline. Nunca te vas a quedar sin poder cobrar porque se cayó la conexión o porque el servidor de un tercero dejó de responder.
+No. Funciona de forma 100% local y autónoma. El mostrador continúa cobrando y registrando movimientos independientemente del estado de la red.
 </details>
 
 <details>
-<summary><strong>¿Tengo que pagar un abono mensual?</strong></summary>
+<summary><strong>¿Cuál es la modalidad de cobro del software?</strong></summary>
 <br>
-<strong>No.</strong> GestionArte se comercializa bajo licencia única por equipo. Pagás una sola vez y el sistema es tuyo para siempre.
+GestionArte se comercializa mediante licencia única y perpetua por equipo. No existen abonos mensuales obligatorios para el uso del sistema.
 </details>
 
 <details>
-<summary><strong>¿Puedo importar mis productos si ya los tengo en un Excel?</strong></summary>
+<summary><strong>¿Se pueden importar listas de productos desde Excel?</strong></summary>
 <br>
-<strong>Sí.</strong> El sistema cuenta con un importador inteligente de planillas Excel y CSV que te permite cargar miles de artículos en segundos, reconociendo códigos de barra, categorías, precios de costo y precios de venta.
+Sí. El sistema incluye un módulo de importación compatible con formatos XLSX y CSV para incorporar catálogos extensos en segundos, asignando códigos, rubros y costos.
 </details>
 
 <details>
-<summary><strong>¿Qué pasa si cambio o formateo mi computadora?</strong></summary>
+<summary><strong>¿Cómo se resguardan los datos del negocio?</strong></summary>
 <br>
-Tus datos están protegidos a través de la herramienta de copias de seguridad de GestionArte. Solo necesitás copiar tu archivo de respaldo a la nueva máquina y continuar trabajando con todo tu historial intacto.
+A través del módulo integrado de copias de seguridad. El archivo generado puede trasladarse a cualquier unidad externa o nueva computadora para reanudar operaciones inmediatamente.
 </details>
 
 <details>
-<summary><strong>¿Es compatible con mi lector de códigos de barra e impresora?</strong></summary>
+<summary><strong>¿Qué accesorios de mostrador son compatibles?</strong></summary>
 <br>
-<strong>Totalmente.</strong> Soporta cualquier lector de códigos de barra USB / inalámbrico estándar y cualquier impresora térmica de tickets de 58mm o 80mm configurada en Windows.
+Cualquier lector de códigos de barras estándar (USB o inalámbrico) y cualquier impresora térmica de recibos (58mm u 80mm) con controlador para Windows.
 </details>
 
 ---
 
-## 📦 Puesta en Marcha y Licenciamiento
+## Distribución y Licenciamiento
 
-GestionArte se distribuye bajo un modelo de **licencia perpetua activada por equipo (Hardware ID)**:
-1. **Instalación limpia:** Se entrega en un ejecutable listo para usar, sin necesidad de instalaciones complicadas de motores de bases de datos externos.
-2. **Activación rápida:** El sistema genera un código de máquina único con el cual se emite tu clave de activación de por vida.
-3. **Migración asistida:** Incluye soporte inicial para dejar configurados los datos de tu negocio y tu catálogo de productos.
+GestionArte se entrega como un paquete de instalación directa, vinculado al identificador de hardware del equipo (Machine ID):
+1. **Instalación:** Ejecutable autónomo sin requerimiento de servidores de bases de datos externos.
+2. **Activación:** Emisión de clave de activación única para la computadora de destino.
+3. **Puesta en marcha:** Asistencia en la configuración inicial de datos fiscales y carga del catálogo inicial.
 
 ---
 
-## 📩 Contacto, Demostraciones y Ventas
+## Contacto Comercial
 
-¿Querés implementar **GestionArte** en tu comercio o solicitar una demostración personalizada?
+Para consultas comerciales, cotizaciones o solicitud de demostración:
 
-* 👤 **Desarrollador / Contacto Comercial:** Paulo Torres
-* 📧 **Email:** [torrespaulo33@gmail.com](mailto:torrespaulo33@gmail.com)
-* 💬 **WhatsApp Comercial:** *(Consultar por privado o vía email)*
-* 🌐 **GitHub:** [@PauloTorres12](https://github.com/PauloTorres12)
+* **Desarrollo y Ventas:** Paulo Torres
+* **Email:** [torrespaulo33@gmail.com](mailto:torrespaulo33@gmail.com)
+* **Perfil en GitHub:** [@PauloTorres12](https://github.com/PauloTorres12)
 
 ---
 
 <div align="center">
-  <sub>GestionArte © 2026. Todos los derechos reservados. Diseñado para potenciar el comercio independiente.</sub>
+  <sub>GestionArte © 2026. Todos los derechos reservados.</sub>
 </div>
